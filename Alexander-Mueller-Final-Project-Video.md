@@ -6,7 +6,7 @@
 This page provide's an overview of Alex's contribution to the AESD Final Project
 Video Outline.
 
-See <TODO: insert link to video>
+See : [Youtube Video Link](https://youtu.be/6KnG7IOAmHU)
 
 # The video demonstrates:
 
